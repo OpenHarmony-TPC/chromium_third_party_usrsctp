@@ -1,10 +1,10 @@
 [
     {
-        "Name": "chromium_third_party_usrsctp",                   # 上游开源软件名全称
-        "License": "LICENSE.md",   # 上游开源软件中包含的许可证信息
-        "License File": "Tuexen",   # 许可证所在文件路径
+        "Name": "usrsctp",                   # 上游开源软件名全称
+        "License": "BSD-3-Clause",   # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE.md",   # 许可证所在文件路径
         "Version Number": "62d7d0c928c9a040dce96aa2f16c00e7e67d59cb",
         "Upstream URL": "https://chromium.googlesource.com/external/github.com/sctplab/usrsctp@62d7d0c928c9a040dce96aa2f16c00e7e67d59cb",   # 上游软件包发布地址
         "Description": "第三方软件usrsctp"           # 开源软件功能描述
-    }
+    },
 ]
